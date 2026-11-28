@@ -1,0 +1,105 @@
+# Rice Business Analytics Dashboard – Business Requirements
+
+## 1. Overall Business Requirements
+- Analyze overall rice business performance using demand, supply, pricing, and trade data.
+- Calculate total rice demand and total rice supply.
+- Identify demand–supply gaps and measure supply shortages.
+- Analyze supply coverage percentage.
+- Compare demand and supply across regions and rice varieties.
+- Analyze rice prices across regions and rice varieties.
+- Calculate average, minimum, and maximum rice prices per kg.
+- Analyze rice price trends over time.
+- Compare import and export demand and supply.
+- Analyze import and export activities across regions and rice varieties.
+- Evaluate regional performance based on demand, supply, shortages, and average prices.
+- Identify rice varieties with the highest and lowest demand.
+- Identify rice varieties with higher shortage percentages and average prices.
+- Analyze historical performance using date-based analysis.
+- Develop interactive Power BI dashboards using KPI cards, charts, tables, and filters.
+- Present business insights to support management decisions.
+
+## 2. Dashboard Page Requirements
+
+### Page 1 – Rice Business Executive Summary
+**KPIs**
+- Total Demand
+- Total Supply
+- Demand–Supply Gap
+- Average Price per kg
+- Total Import Demand
+- Total Import Supply
+- Total Export Demand
+- Total Export Supply
+
+**Visuals**
+- Import and Supply by Rice Type
+- Price Trend over Date
+- Demand vs Supply over Time
+- Demand vs Supply by Region
+
+### Page 2 – Demand vs Supply Analysis
+**KPIs**
+- Total Demand
+- Total Supply
+- Demand–Supply Gap
+- Supply/Demand Percentage
+
+**Visuals**
+- Demand vs Supply by Region
+- Demand vs Supply by Rice Type
+- Demand vs Supply over Time
+
+### Page 3 – Rice Price Analysis
+**KPIs**
+- Average Price per kg
+- Minimum Price per kg
+- Maximum Price per kg
+
+**Visuals**
+- Average Price by Rice Type
+- Average Price by Region
+- Price Trend over Date
+- Rice Type vs Region Price Comparison Matrix
+
+### Page 4 – Import vs Export Business
+**KPIs**
+- Total Import Demand
+- Total Import Supply
+- Total Export Demand
+- Total Export Supply
+
+**Visuals**
+- Import vs Export Demand and Supply
+- Import vs Export by Rice Type
+- Import vs Export by Region
+
+**Filter**
+- Year
+
+### Page 5 – Regional Performance
+**Table / Matrix**
+- Region
+- Total Demand
+- Total Supply
+- Demand–Supply Gap
+- Average Price per kg
+
+**Visuals**
+- Average Price by Region
+- Demand vs Supply by Region
+
+### Page 6 – Rice Type Performance
+**Table / Matrix**
+- Rice Type
+- Total Demand
+- Total Supply
+- Gap Percentage
+- Average Price per kg
+- Total Import Supply
+- Total Export Supply
+
+**Visuals**
+- Average Price by Rice Type
+- Demand by Rice Type
+- Supply by Rice Type
+- Import vs Export Supply by Rice Type
