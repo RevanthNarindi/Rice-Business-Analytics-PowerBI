@@ -56,3 +56,7 @@ Rice-Business-Analytics-PowerBI/
 ## 🎯 Project Objective
 
 To transform raw rice business data into meaningful insights through interactive dashboards and data analysis, supporting better business understanding and decision-making.
+
+## 🤝 Connect With Me
+
+**LinkedIn:** [Revanth Narindi](https://www.linkedin.com/in/revanth-narindi/)
